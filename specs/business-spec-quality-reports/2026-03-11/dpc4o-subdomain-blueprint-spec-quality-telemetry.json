@@ -1,0 +1,98 @@
+{
+  "specificationName": "DPC4O DAP Blueprint Subdomain Enhancement",
+  "specPath": "c:\\Users\\DAN_PATEL\\OneDrive - Dell Technologies\\Documents\\SDD\\dpc4o-subdomain-blueprint-spec.md",
+  "reportDate": "2026-03-11",
+  "owner": "Dell Private Cloud for OpenShift Product Management",
+  "finalScore": 87,
+  "approvalStatus": "Approved",
+  "componentScores": {
+    "Summary": 5,
+    "Problem Statement": 5,
+    "Business Value": 5,
+    "Customer Value": 5,
+    "User Personas": 5,
+    "Use Cases": 5,
+    "Usability": 3,
+    "Reliability": 3,
+    "Supportability": 5,
+    "Security": 5,
+    "Performance": 3,
+    "Telemetry": 4,
+    "APIs": 3,
+    "Documentation": 5,
+    "Dependencies": 5,
+    "Risks": 5,
+    "Opportunity Cost": 5,
+    "Acceptance Criteria": 5,
+    "Feature Scope & Sequencing": 5,
+    "Artifacts": 5
+  },
+  "appliedStatus": {
+    "Summary": "Yes",
+    "Problem Statement": "Yes",
+    "Business Value": "Yes",
+    "Customer Value": "Yes",
+    "User Personas": "Yes",
+    "Use Cases": "Yes",
+    "Usability": "Yes",
+    "Reliability": "Yes",
+    "Supportability": "Yes",
+    "Security": "Yes",
+    "Performance": "Yes",
+    "Telemetry": "Yes",
+    "APIs": "Yes",
+    "Documentation": "Yes",
+    "Dependencies": "Yes",
+    "Risks": "Yes",
+    "Opportunity Cost": "Yes",
+    "Acceptance Criteria": "Yes",
+    "Feature Scope & Sequencing": "Yes",
+    "Artifacts": "Yes"
+  },
+  "deductions": {
+    "implementationLeakage": 0,
+    "structuralPenalty": 0,
+    "invalidNAPenalty": 0
+  },
+  "baseWeightedScore": 87,
+  "topImpactDeficiencies": [
+    {
+      "component": "Performance",
+      "score": 3,
+      "weightedDeficit": 1.4
+    },
+    {
+      "component": "Usability", 
+      "score": 3,
+      "weightedDeficit": 1.4
+    },
+    {
+      "component": "Reliability",
+      "score": 3, 
+      "weightedDeficit": 1.4
+    },
+    {
+      "component": "APIs",
+      "score": 3,
+      "weightedDeficit": 1.4
+    },
+    {
+      "component": "Telemetry",
+      "score": 4,
+      "weightedDeficit": 0.9
+    }
+  ],
+  "traceabilityMetadata": {
+    "specificationName": "Present",
+    "ownerFullName": "Present", 
+    "creationDate": "Present",
+    "versionHistory": "Present",
+    "productTarget": "Present",
+    "primaryDomain": "Present"
+  },
+  "naComponents": {
+    "count": 0,
+    "valid": [],
+    "invalid": []
+  }
+}
